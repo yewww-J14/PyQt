@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="File">
+    <file>Koala.jpeg</file>
+    <file>../Lab/Lab3/images/new.png</file>
+  </qresource>
+</RCC>
